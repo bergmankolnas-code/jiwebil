@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#eefaf1"/>
+  <g transform="translate(70,220)">
+    <rect x="0" y="50" width="620" height="100" rx="16" fill="#4aa96c" />
+    <rect x="160" y="10" width="280" height="70" rx="12" fill="#4aa96c" />
+    <circle cx="180" cy="170" r="36" fill="#222" />
+    <circle cx="460" cy="170" r="36" fill="#222" />
+    <circle cx="180" cy="170" r="18" fill="#fff" />
+    <circle cx="460" cy="170" r="18" fill="#fff" />
+  </g>
+  <text x="50" y="40" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#333">Jiwebil - Exempelbild 3</text>
+</svg>
